@@ -1,0 +1,14 @@
+# openai API key
+.env
+
+# Database: Keep logs local
+*.db
+*.sqlite3
+
+# Python junk
+__pycache__/
+venv/
+.pytest_cache/
+
+# OS junk
+.DS_Store
